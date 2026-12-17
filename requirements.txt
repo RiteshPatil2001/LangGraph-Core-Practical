@@ -1,0 +1,26 @@
+# LangChain
+langchain
+langchain-core
+langchain_community
+langchain_mcp_adapters
+
+# LangGraph
+langgraph
+
+# Model
+langchain-groq
+langchain_huggingface
+
+# Environment Variable Management
+python-dotenv
+
+# Frontend
+streamlit
+
+#inbuild tools
+duckduckgo_search
+ddgs
+
+sentence-transformers
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
